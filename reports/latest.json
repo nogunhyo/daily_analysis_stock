@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T12:35:37.231341+09:00",
+ "generated_at": "2026-11-30T11:59:29.287492+09:00",
  "regimes": {
   "US": {
    "label": "약세",
@@ -9,9 +9,9 @@
   },
   "KR": {
    "label": "약세",
-   "vs_sma50_pct": -16.94,
-   "vs_sma200_pct": -24.5,
-   "last_date": "2026-11-27"
+   "vs_sma50_pct": -13.17,
+   "vs_sma200_pct": -21.5,
+   "last_date": "2026-11-30"
   }
  },
  "picks": [],
@@ -45,10 +45,10 @@
    "name": "마이크로소프트",
    "market": "US",
    "layer": "플랫폼·클라우드",
-   "score": 59.0,
+   "score": 58.1,
    "setup": "셋업 없음",
    "trend_points": 7,
-   "rs_rank": 80.0,
+   "rs_rank": 77.0,
    "close": 492.8500061035156,
    "last_date": "2026-11-27"
   },
@@ -57,10 +57,10 @@
    "name": "팔란티어",
    "market": "US",
    "layer": "소프트웨어·데이터/에이전트",
-   "score": 58.1,
+   "score": 56.9,
    "setup": "셋업 없음",
    "trend_points": 7,
-   "rs_rank": 77.0,
+   "rs_rank": 73.0,
    "close": 172.1699981689453,
    "last_date": "2026-11-27"
   },
@@ -101,18 +101,6 @@
    "last_date": "2026-11-27"
   },
   {
-   "ticker": "AMZN",
-   "name": "아마존",
-   "market": "US",
-   "layer": "플랫폼·클라우드/자체칩",
-   "score": 46.0,
-   "setup": "셋업 없음",
-   "trend_points": 5,
-   "rs_rank": 70.0,
-   "close": 254.1199951171875,
-   "last_date": "2026-11-27"
-  },
-  {
    "ticker": "MRVL",
    "name": "마벨",
    "market": "US",
@@ -125,27 +113,39 @@
    "last_date": "2026-11-27"
   },
   {
-   "ticker": "ALAB",
-   "name": "아스테라 랩스",
-   "market": "US",
-   "layer": "네트워크·칩간연결",
-   "score": 41.9,
-   "setup": "셋업 없음",
-   "trend_points": 4,
-   "rs_rank": 73.0,
-   "close": 206.83999633789062,
-   "last_date": "2026-11-27"
-  },
-  {
    "ticker": "000660.KS",
    "name": "SK하이닉스",
    "market": "KR",
    "layer": "메모리·HBM",
-   "score": 35.1,
+   "score": 44.0,
    "setup": "셋업 없음",
-   "trend_points": 3,
+   "trend_points": 4,
+   "rs_rank": 80.0,
+   "close": 1188000.0,
+   "last_date": "2026-11-30"
+  },
+  {
+   "ticker": "ALAB",
+   "name": "아스테라 랩스",
+   "market": "US",
+   "layer": "네트워크·칩간연결",
+   "score": 41.0,
+   "setup": "셋업 없음",
+   "trend_points": 4,
+   "rs_rank": 70.0,
+   "close": 206.83999633789062,
+   "last_date": "2026-11-27"
+  },
+  {
+   "ticker": "AMZN",
+   "name": "아마존",
+   "market": "US",
+   "layer": "플랫폼·클라우드/자체칩",
+   "score": 40.1,
+   "setup": "셋업 없음",
+   "trend_points": 4,
    "rs_rank": 67.0,
-   "close": 1110000.0,
+   "close": 254.1199951171875,
    "last_date": "2026-11-27"
   },
   {
@@ -157,8 +157,8 @@
    "setup": "셋업 없음",
    "trend_points": 3,
    "rs_rank": 63.0,
-   "close": 179100.0,
-   "last_date": "2026-11-27"
+   "close": 184700.0,
+   "last_date": "2026-11-30"
   },
   {
    "ticker": "ASML",
@@ -221,6 +221,18 @@
    "last_date": "2026-11-27"
   },
   {
+   "ticker": "267260.KS",
+   "name": "HD현대일렉트릭",
+   "market": "KR",
+   "layer": "전력·초고압변압기",
+   "score": 23.9,
+   "setup": "돌파 대기",
+   "trend_points": 1,
+   "rs_rank": 3.0,
+   "close": 451500.0,
+   "last_date": "2026-11-30"
+  },
+  {
    "ticker": "010120.KS",
    "name": "LS ELECTRIC",
    "market": "KR",
@@ -229,8 +241,8 @@
    "setup": "셋업 없음",
    "trend_points": 3,
    "rs_rank": 27.0,
-   "close": 121700.0,
-   "last_date": "2026-11-27"
+   "close": 128200.0,
+   "last_date": "2026-11-30"
   },
   {
    "ticker": "ETN",
@@ -257,16 +269,16 @@
    "last_date": "2026-11-27"
   },
   {
-   "ticker": "GOOGL",
-   "name": "알파벳",
-   "market": "US",
-   "layer": "플랫폼·클라우드/자체칩",
+   "ticker": "042700.KS",
+   "name": "한미반도체",
+   "market": "KR",
+   "layer": "장비·HBM 본더",
    "score": 16.1,
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 37.0,
-   "close": 274.9599914550781,
-   "last_date": "2026-11-27"
+   "close": 161900.0,
+   "last_date": "2026-11-30"
   },
   {
    "ticker": "VRT",
@@ -293,15 +305,15 @@
    "last_date": "2026-11-27"
   },
   {
-   "ticker": "042700.KS",
-   "name": "한미반도체",
-   "market": "KR",
-   "layer": "장비·HBM 본더",
+   "ticker": "GOOGL",
+   "name": "알파벳",
+   "market": "US",
+   "layer": "플랫폼·클라우드/자체칩",
    "score": 14.9,
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 33.0,
-   "close": 161200.0,
+   "close": 274.9599914550781,
    "last_date": "2026-11-27"
   },
   {
@@ -309,10 +321,10 @@
    "name": "크레도",
    "market": "US",
    "layer": "네트워크·고속케이블",
-   "score": 13.9,
+   "score": 13.0,
    "setup": "셋업 없음",
    "trend_points": 2,
-   "rs_rank": 13.0,
+   "rs_rank": 10.0,
    "close": 115.56999969482422,
    "last_date": "2026-11-27"
   },
@@ -345,36 +357,24 @@
    "name": "효성중공업",
    "market": "KR",
    "layer": "전력·변압기/차단기",
-   "score": 8.0,
+   "score": 8.9,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 10.0,
-   "close": 1724000.0,
-   "last_date": "2026-11-27"
-  },
-  {
-   "ticker": "267260.KS",
-   "name": "HD현대일렉트릭",
-   "market": "KR",
-   "layer": "전력·초고압변압기",
-   "score": 2.1,
-   "setup": "셋업 없음",
-   "trend_points": 0,
-   "rs_rank": 7.0,
-   "close": 418500.0,
-   "last_date": "2026-11-27"
+   "rs_rank": 13.0,
+   "close": 1869000.0,
+   "last_date": "2026-11-30"
   },
   {
    "ticker": "034020.KS",
    "name": "두산에너빌리티",
    "market": "KR",
    "layer": "전력·가스터빈/원전",
-   "score": 0.9,
+   "score": 2.1,
    "setup": "셋업 없음",
    "trend_points": 0,
-   "rs_rank": 3.0,
-   "close": 43900.0,
-   "last_date": "2026-11-27"
+   "rs_rank": 7.0,
+   "close": 46000.0,
+   "last_date": "2026-11-30"
   }
  ],
  "skipped": []
