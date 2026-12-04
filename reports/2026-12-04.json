@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:13:20.613387+09:00",
+ "generated_at": "2026-12-04T19:50:01.763217+09:00",
  "regimes": {
   "US": {
    "label": "약세",
@@ -9,9 +9,9 @@
   },
   "KR": {
    "label": "약세",
-   "vs_sma50_pct": -4.03,
-   "vs_sma200_pct": -14.59,
-   "last_date": "2026-12-03"
+   "vs_sma50_pct": -8.49,
+   "vs_sma200_pct": -19.1,
+   "last_date": "2026-12-04"
   }
  },
  "picks": [
@@ -28,7 +28,7 @@
    "last_date": "2026-12-03",
    "thesis": "온톨로지(기업 데이터를 AI가 이해하는 구조로 정리)로 에이전트를 실제 업무에 투입. 리스크: 매우 높은 밸류에이션",
    "entry_rule": "피벗(최근 20일 고가) 돌파 시 매수 (증권사 '감시주문/스톱 매수' 활용)",
-   "pivot": 184.88510131835938,
+   "pivot": 184.88499450683594,
    "atr": 8.9861,
    "excess_63d_pct": 5.83,
    "trend_failed": [
@@ -79,7 +79,7 @@
    "thesis": "최대 클라우드 AWS, 자체칩(Trainium)으로 추론 원가 절감",
    "entry_rule": "21일 EMA 부근 눌림 → 최근 거래일 고가를 넘으면(반등 확인) 매수",
    "pivot": 275.3399963378906,
-   "atr": 9.8483,
+   "atr": 9.848,
    "excess_63d_pct": 6.2,
    "trend_failed": [
     "RS≥70"
@@ -162,7 +162,7 @@
    "setup": "셋업 없음",
    "trend_points": 8,
    "rs_rank": 93.0,
-   "close": 373.6600036621094,
+   "close": 373.6499938964844,
    "last_date": "2026-12-03"
   },
   {
@@ -174,7 +174,7 @@
    "setup": "셋업 없음",
    "trend_points": 8,
    "rs_rank": 87.0,
-   "close": 201.11500549316406,
+   "close": 201.14999389648438,
    "last_date": "2026-12-03"
   },
   {
@@ -186,7 +186,7 @@
    "setup": "돌파 대기",
    "trend_points": 5,
    "rs_rank": 70.0,
-   "close": 270.125,
+   "close": 270.0400085449219,
    "last_date": "2026-12-03"
   },
   {
@@ -206,11 +206,23 @@
    "name": "GE 버노바",
    "market": "US",
    "layer": "전력·가스터빈/전력망",
-   "score": 51.0,
+   "score": 51.9,
    "setup": "돌파 대기",
    "trend_points": 3,
-   "rs_rank": 60.0,
-   "close": 841.9249877929688,
+   "rs_rank": 63.0,
+   "close": 841.3900146484375,
+   "last_date": "2026-12-03"
+  },
+  {
+   "ticker": "MSFT",
+   "name": "마이크로소프트",
+   "market": "US",
+   "layer": "플랫폼·클라우드",
+   "score": 47.1,
+   "setup": "셋업 없음",
+   "trend_points": 6,
+   "rs_rank": 57.0,
+   "close": 467.1099853515625,
    "last_date": "2026-12-03"
   },
   {
@@ -226,18 +238,6 @@
    "last_date": "2026-12-03"
   },
   {
-   "ticker": "MSFT",
-   "name": "마이크로소프트",
-   "market": "US",
-   "layer": "플랫폼·클라우드",
-   "score": 45.9,
-   "setup": "셋업 없음",
-   "trend_points": 6,
-   "rs_rank": 53.0,
-   "close": 467.1099853515625,
-   "last_date": "2026-12-03"
-  },
-  {
    "ticker": "MRVL",
    "name": "마벨",
    "market": "US",
@@ -250,18 +250,6 @@
    "last_date": "2026-12-03"
   },
   {
-   "ticker": "010120.KS",
-   "name": "LS ELECTRIC",
-   "market": "KR",
-   "layer": "전력·배전",
-   "score": 44.1,
-   "setup": "돌파 대기",
-   "trend_points": 3,
-   "rs_rank": 37.0,
-   "close": 151700.0,
-   "last_date": "2026-12-02"
-  },
-  {
    "ticker": "000660.KS",
    "name": "SK하이닉스",
    "market": "KR",
@@ -270,8 +258,8 @@
    "setup": "셋업 없음",
    "trend_points": 4,
    "rs_rank": 80.0,
-   "close": 1291000.0,
-   "last_date": "2026-12-02"
+   "close": 1253000.0,
+   "last_date": "2026-12-04"
   },
   {
    "ticker": "ALAB",
@@ -286,26 +274,14 @@
    "last_date": "2026-12-03"
   },
   {
-   "ticker": "298040.KS",
-   "name": "효성중공업",
-   "market": "KR",
-   "layer": "전력·변압기/차단기",
-   "score": 39.0,
-   "setup": "돌파 대기",
-   "trend_points": 3,
-   "rs_rank": 20.0,
-   "close": 2116000.0,
-   "last_date": "2026-12-02"
-  },
-  {
    "ticker": "GOOGL",
    "name": "알파벳",
    "market": "US",
    "layer": "플랫폼·클라우드/자체칩",
-   "score": 36.0,
+   "score": 36.9,
    "setup": "돌파 대기",
    "trend_points": 1,
-   "rs_rank": 30.0,
+   "rs_rank": 33.0,
    "close": 291.7099914550781,
    "last_date": "2026-12-03"
   },
@@ -314,11 +290,35 @@
    "name": "TSMC",
    "market": "US",
    "layer": "파운드리·첨단패키징",
+   "score": 35.9,
+   "setup": "셋업 없음",
+   "trend_points": 4,
+   "rs_rank": 53.0,
+   "close": 376.04998779296875,
+   "last_date": "2026-12-03"
+  },
+  {
+   "ticker": "010120.KS",
+   "name": "LS ELECTRIC",
+   "market": "KR",
+   "layer": "전력·배전",
    "score": 35.0,
    "setup": "셋업 없음",
    "trend_points": 4,
    "rs_rank": 50.0,
-   "close": 375.739990234375,
+   "close": 155700.0,
+   "last_date": "2026-12-04"
+  },
+  {
+   "ticker": "LITE",
+   "name": "루멘텀",
+   "market": "US",
+   "layer": "네트워크·광레이저",
+   "score": 33.0,
+   "setup": "셋업 없음",
+   "trend_points": 3,
+   "rs_rank": 60.0,
+   "close": 612.6400146484375,
    "last_date": "2026-12-03"
   },
   {
@@ -326,34 +326,22 @@
    "name": "삼성전자",
    "market": "KR",
    "layer": "메모리·파운드리",
-   "score": 33.9,
+   "score": 29.1,
    "setup": "셋업 없음",
    "trend_points": 3,
-   "rs_rank": 63.0,
-   "close": 195500.0,
-   "last_date": "2026-12-02"
-  },
-  {
-   "ticker": "LITE",
-   "name": "루멘텀",
-   "market": "US",
-   "layer": "네트워크·광레이저",
-   "score": 32.1,
-   "setup": "셋업 없음",
-   "trend_points": 3,
-   "rs_rank": 57.0,
-   "close": 612.6400146484375,
-   "last_date": "2026-12-03"
+   "rs_rank": 47.0,
+   "close": 188800.0,
+   "last_date": "2026-12-04"
   },
   {
    "ticker": "AVGO",
    "name": "브로드컴",
    "market": "US",
    "layer": "연산·맞춤형칩/네트워크",
-   "score": 27.9,
+   "score": 27.0,
    "setup": "셋업 없음",
    "trend_points": 3,
-   "rs_rank": 43.0,
+   "rs_rank": 40.0,
    "close": 344.0799865722656,
    "last_date": "2026-12-03"
   },
@@ -362,36 +350,36 @@
    "name": "ASML",
    "market": "US",
    "layer": "장비·EUV",
-   "score": 22.0,
+   "score": 21.1,
    "setup": "셋업 없음",
    "trend_points": 2,
-   "rs_rank": 40.0,
+   "rs_rank": 37.0,
    "close": 1368.219970703125,
    "last_date": "2026-12-03"
+  },
+  {
+   "ticker": "298040.KS",
+   "name": "효성중공업",
+   "market": "KR",
+   "layer": "전력·변압기/차단기",
+   "score": 21.0,
+   "setup": "셋업 없음",
+   "trend_points": 3,
+   "rs_rank": 20.0,
+   "close": 2167000.0,
+   "last_date": "2026-12-04"
   },
   {
    "ticker": "ETN",
    "name": "이튼",
    "market": "US",
    "layer": "전력·배전/UPS",
-   "score": 19.1,
+   "score": 17.9,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 47.0,
-   "close": 356.0350036621094,
+   "rs_rank": 43.0,
+   "close": 356.010009765625,
    "last_date": "2026-12-03"
-  },
-  {
-   "ticker": "042700.KS",
-   "name": "한미반도체",
-   "market": "KR",
-   "layer": "장비·HBM 본더",
-   "score": 14.9,
-   "setup": "셋업 없음",
-   "trend_points": 1,
-   "rs_rank": 33.0,
-   "close": 176500.0,
-   "last_date": "2026-12-02"
   },
   {
    "ticker": "CRDO",
@@ -406,15 +394,39 @@
    "last_date": "2026-12-03"
   },
   {
-   "ticker": "NOW",
-   "name": "서비스나우",
-   "market": "US",
-   "layer": "소프트웨어·워크플로",
+   "ticker": "042700.KS",
+   "name": "한미반도체",
+   "market": "KR",
+   "layer": "장비·HBM 본더",
+   "score": 13.1,
+   "setup": "셋업 없음",
+   "trend_points": 1,
+   "rs_rank": 27.0,
+   "close": 169100.0,
+   "last_date": "2026-12-04"
+  },
+  {
+   "ticker": "267260.KS",
+   "name": "HD현대일렉트릭",
+   "market": "KR",
+   "layer": "전력·초고압변압기",
    "score": 13.0,
    "setup": "셋업 없음",
    "trend_points": 2,
    "rs_rank": 10.0,
-   "close": 87.73999786376953,
+   "close": 528000.0,
+   "last_date": "2026-12-04"
+  },
+  {
+   "ticker": "NOW",
+   "name": "서비스나우",
+   "market": "US",
+   "layer": "소프트웨어·워크플로",
+   "score": 12.1,
+   "setup": "셋업 없음",
+   "trend_points": 2,
+   "rs_rank": 7.0,
+   "close": 87.75,
    "last_date": "2026-12-03"
   },
   {
@@ -426,7 +438,7 @@
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 23.0,
-   "close": 205.5749969482422,
+   "close": 205.5399932861328,
    "last_date": "2026-12-03"
   },
   {
@@ -446,24 +458,12 @@
    "name": "컨스텔레이션 에너지",
    "market": "US",
    "layer": "전력·원전",
-   "score": 8.1,
+   "score": 9.0,
    "setup": "셋업 없음",
    "trend_points": 0,
-   "rs_rank": 27.0,
+   "rs_rank": 30.0,
    "close": 263.5,
    "last_date": "2026-12-03"
-  },
-  {
-   "ticker": "267260.KS",
-   "name": "HD현대일렉트릭",
-   "market": "KR",
-   "layer": "전력·초고압변압기",
-   "score": 7.1,
-   "setup": "셋업 없음",
-   "trend_points": 1,
-   "rs_rank": 7.0,
-   "close": 493000.0,
-   "last_date": "2026-12-02"
   },
   {
    "ticker": "034020.KS",
@@ -474,8 +474,8 @@
    "setup": "셋업 없음",
    "trend_points": 0,
    "rs_rank": 3.0,
-   "close": 48700.0,
-   "last_date": "2026-12-02"
+   "close": 49500.0,
+   "last_date": "2026-12-04"
   }
  ],
  "skipped": []
