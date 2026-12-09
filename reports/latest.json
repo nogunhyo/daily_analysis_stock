@@ -1,238 +1,249 @@
 {
- "generated_at": "2026-12-08T16:18:43.378700+09:00",
+ "generated_at": "2026-12-09T15:13:42.933108+09:00",
  "regimes": {
   "US": {
    "label": "약세",
-   "vs_sma50_pct": -7.49,
-   "vs_sma200_pct": -5.9,
-   "last_date": "2026-12-07"
+   "vs_sma50_pct": -6.45,
+   "vs_sma200_pct": -5.12,
+   "last_date": "2026-12-08"
   },
   "KR": {
    "label": "약세",
-   "vs_sma50_pct": -6.22,
-   "vs_sma200_pct": -18.23,
-   "last_date": "2026-12-08"
+   "vs_sma50_pct": -7.32,
+   "vs_sma200_pct": -19.69,
+   "last_date": "2026-12-09"
   }
  },
  "picks": [
-  {
-   "ticker": "CRWD",
-   "name": "크라우드스트라이크",
-   "market": "US",
-   "layer": "소프트웨어·보안",
-   "score": 86.0,
-   "setup": "눌림목",
-   "trend_points": 8,
-   "rs_rank": 100.0,
-   "close": 245.47000122070312,
-   "last_date": "2026-12-07",
-   "thesis": "에이전트가 늘수록 '누가 무엇에 접근하나'를 지키는 보안 수요 증가. 엔드포인트 보안 선두",
-   "entry_rule": "21일 EMA 부근 눌림 → 최근 거래일 고가를 넘으면(반등 확인) 매수",
-   "pivot": 278.3699951171875,
-   "atr": 16.9334,
-   "excess_63d_pct": 27.11,
-   "trend_failed": [],
-   "plan": {
-    "entry": 270.3,
-    "stop": 236.43,
-    "r": 33.87,
-    "risk_pct": 12.53,
-    "add1": 304.17,
-    "add1_stop": 270.3,
-    "add2": 338.04,
-    "add2_stop": 304.17,
-    "target": 371.91,
-    "target_r": 3,
-    "tranche_pcts": [
-     3.99,
-     2.39,
-     1.6
-    ],
-    "risk_budget_pct": 0.5
-   },
-   "warnings": [
-    "손절폭 12.5%로 큼 → 비중 자동 축소됨",
-    "시장 약세 구간 → 1회 위험 절반으로 축소"
-   ],
-   "earnings_date": "2027-03-02",
-   "fundamentals": {
-    "revenue_growth_yoy_pct": 28.3,
-    "earnings_growth_yoy_pct": null,
-    "operating_margin_pct": -1.3,
-    "forward_pe": 147.9,
-    "trailing_pe": 2045.6,
-    "source": "Yahoo Finance (누락·오류 가능, 참고용)"
-   }
-  },
-  {
-   "ticker": "ANET",
-   "name": "아리스타 네트웍스",
-   "market": "US",
-   "layer": "네트워크·스위치",
-   "score": 80.9,
-   "setup": "눌림목",
-   "trend_points": 8,
-   "rs_rank": 83.0,
-   "close": 191.1999969482422,
-   "last_date": "2026-12-07",
-   "thesis": "GPU 클러스터를 묶는 AI 데이터센터 이더넷 스위치 선두. 안정적인 네트워크 OS(EOS)가 해자",
-   "entry_rule": "21일 EMA 부근 눌림 → 최근 거래일 고가를 넘으면(반등 확인) 매수",
-   "pivot": 212.15499877929688,
-   "atr": 12.2144,
-   "excess_63d_pct": 8.31,
-   "trend_failed": [],
-   "plan": {
-    "entry": 195.92,
-    "stop": 171.49,
-    "r": 24.43,
-    "risk_pct": 12.47,
-    "add1": 220.35,
-    "add1_stop": 195.92,
-    "add2": 244.78,
-    "add2_stop": 220.35,
-    "target": 269.21,
-    "target_r": 3,
-    "tranche_pcts": [
-     4.01,
-     2.41,
-     1.6
-    ],
-    "risk_budget_pct": 0.5
-   },
-   "warnings": [
-    "손절폭 12.5%로 큼 → 비중 자동 축소됨",
-    "시장 약세 구간 → 1회 위험 절반으로 축소"
-   ],
-   "earnings_date": "2027-02-09",
-   "fundamentals": {
-    "revenue_growth_yoy_pct": 58.5,
-    "earnings_growth_yoy_pct": 82.1,
-    "operating_margin_pct": 43.8,
-    "forward_pe": 31.7,
-    "trailing_pe": 51.3,
-    "source": "Yahoo Finance (누락·오류 가능, 참고용)"
-   }
-  }
- ],
- "universe": [
-  {
-   "ticker": "CRWD",
-   "name": "크라우드스트라이크",
-   "market": "US",
-   "layer": "소프트웨어·보안",
-   "score": 86.0,
-   "setup": "눌림목",
-   "trend_points": 8,
-   "rs_rank": 100.0,
-   "close": 245.47000122070312,
-   "last_date": "2026-12-07"
-  },
-  {
-   "ticker": "PLTR",
-   "name": "팔란티어",
-   "market": "US",
-   "layer": "소프트웨어·데이터/에이전트",
-   "score": 81.0,
-   "setup": "돌파 대기",
-   "trend_points": 7,
-   "rs_rank": 80.0,
-   "close": 177.55999755859375,
-   "last_date": "2026-12-07"
-  },
-  {
-   "ticker": "ANET",
-   "name": "아리스타 네트웍스",
-   "market": "US",
-   "layer": "네트워크·스위치",
-   "score": 80.9,
-   "setup": "눌림목",
-   "trend_points": 8,
-   "rs_rank": 83.0,
-   "close": 191.1999969482422,
-   "last_date": "2026-12-07"
-  },
   {
    "ticker": "NET",
    "name": "클라우드플레어",
    "market": "US",
    "layer": "소프트웨어·엣지네트워크/보안",
-   "score": 69.1,
-   "setup": "셋업 없음",
+   "score": 87.1,
+   "setup": "돌파 대기",
    "trend_points": 8,
    "rs_rank": 97.0,
-   "close": 362.29998779296875,
-   "last_date": "2026-12-07"
+   "close": 376.0,
+   "last_date": "2026-12-08",
+   "thesis": "전 세계 엣지 네트워크로 AI 크롤러·에이전트 트래픽 관리와 과금 인프라 제공. 리스크: 높은 밸류에이션",
+   "entry_rule": "피벗(최근 20일 고가) 돌파 시 매수 (증권사 '감시주문/스톱 매수' 활용)",
+   "pivot": 389.0,
+   "atr": 23.7822,
+   "excess_63d_pct": 28.88,
+   "trend_failed": [],
+   "plan": {
+    "entry": 391.38,
+    "stop": 343.81,
+    "r": 47.57,
+    "risk_pct": 12.15,
+    "add1": 438.95,
+    "add1_stop": 391.38,
+    "add2": 486.52,
+    "add2_stop": 438.95,
+    "target": 534.09,
+    "target_r": 3,
+    "tranche_pcts": [
+     4.11,
+     2.47,
+     1.65
+    ],
+    "risk_budget_pct": 0.5
+   },
+   "warnings": [
+    "손절폭 12.2%로 큼 → 비중 자동 축소됨",
+    "시장 약세 구간 → 1회 위험 절반으로 축소"
+   ],
+   "earnings_date": "2027-02-09",
+   "fundamentals": {
+    "revenue_growth_yoy_pct": 39.2,
+    "earnings_growth_yoy_pct": null,
+    "operating_margin_pct": -7.9,
+    "forward_pe": 201.8,
+    "trailing_pe": null,
+    "source": "Yahoo Finance (누락·오류 가능, 참고용)"
+   }
   },
   {
    "ticker": "AMZN",
    "name": "아마존",
    "market": "US",
    "layer": "플랫폼·클라우드/자체칩",
-   "score": 58.1,
-   "setup": "셋업 없음",
-   "trend_points": 7,
+   "score": 86.1,
+   "setup": "눌림목",
+   "trend_points": 8,
    "rs_rank": 77.0,
-   "close": 255.25999450683594,
-   "last_date": "2026-12-07"
+   "close": 259.42999267578125,
+   "last_date": "2026-12-08",
+   "thesis": "최대 클라우드 AWS, 자체칩(Trainium)으로 추론 원가 절감",
+   "entry_rule": "21일 EMA 부근 눌림 → 최근 거래일 고가를 넘으면(반등 확인) 매수",
+   "pivot": 275.3399963378906,
+   "atr": 9.0176,
+   "excess_63d_pct": 11.99,
+   "trend_failed": [],
+   "plan": {
+    "entry": 262.46,
+    "stop": 244.42,
+    "r": 18.04,
+    "risk_pct": 6.87,
+    "add1": 280.5,
+    "add1_stop": 262.46,
+    "add2": 298.54,
+    "add2_stop": 280.5,
+    "target": 316.58,
+    "target_r": 3,
+    "tranche_pcts": [
+     7.27,
+     4.36,
+     2.91
+    ],
+    "risk_budget_pct": 0.5
+   },
+   "warnings": [
+    "시장 약세 구간 → 1회 위험 절반으로 축소"
+   ],
+   "earnings_date": "2027-02-04",
+   "fundamentals": {
+    "revenue_growth_yoy_pct": 12.1,
+    "earnings_growth_yoy_pct": -3.1,
+    "operating_margin_pct": 13.1,
+    "forward_pe": 23.7,
+    "trailing_pe": 21.0,
+    "source": "Yahoo Finance (누락·오류 가능, 참고용)"
+   }
+  }
+ ],
+ "universe": [
+  {
+   "ticker": "NET",
+   "name": "클라우드플레어",
+   "market": "US",
+   "layer": "소프트웨어·엣지네트워크/보안",
+   "score": 87.1,
+   "setup": "돌파 대기",
+   "trend_points": 8,
+   "rs_rank": 97.0,
+   "close": 376.0,
+   "last_date": "2026-12-08"
   },
   {
-   "ticker": "AMD",
-   "name": "AMD",
+   "ticker": "PLTR",
+   "name": "팔란티어",
    "market": "US",
-   "layer": "연산·GPU/CPU",
-   "score": 52.0,
+   "layer": "소프트웨어·데이터/에이전트",
+   "score": 86.9,
+   "setup": "돌파 대기",
+   "trend_points": 8,
+   "rs_rank": 83.0,
+   "close": 184.4199981689453,
+   "last_date": "2026-12-08"
+  },
+  {
+   "ticker": "AMZN",
+   "name": "아마존",
+   "market": "US",
+   "layer": "플랫폼·클라우드/자체칩",
+   "score": 86.1,
+   "setup": "눌림목",
+   "trend_points": 8,
+   "rs_rank": 77.0,
+   "close": 259.42999267578125,
+   "last_date": "2026-12-08"
+  },
+  {
+   "ticker": "CRWD",
+   "name": "크라우드스트라이크",
+   "market": "US",
+   "layer": "소프트웨어·보안",
+   "score": 70.0,
    "setup": "셋업 없음",
-   "trend_points": 5,
-   "rs_rank": 90.0,
-   "close": 428.69000244140625,
-   "last_date": "2026-12-07"
+   "trend_points": 8,
+   "rs_rank": 100.0,
+   "close": 257.2300109863281,
+   "last_date": "2026-12-08"
+  },
+  {
+   "ticker": "ANET",
+   "name": "아리스타 네트웍스",
+   "market": "US",
+   "layer": "네트워크·스위치",
+   "score": 66.1,
+   "setup": "셋업 없음",
+   "trend_points": 8,
+   "rs_rank": 87.0,
+   "close": 193.6199951171875,
+   "last_date": "2026-12-08"
   },
   {
    "ticker": "MSFT",
    "name": "마이크로소프트",
    "market": "US",
    "layer": "플랫폼·클라우드",
-   "score": 51.0,
+   "score": 56.9,
    "setup": "셋업 없음",
-   "trend_points": 6,
-   "rs_rank": 70.0,
-   "close": 458.57000732421875,
-   "last_date": "2026-12-07"
+   "trend_points": 7,
+   "rs_rank": 73.0,
+   "close": 476.8800048828125,
+   "last_date": "2026-12-08"
+  },
+  {
+   "ticker": "AMD",
+   "name": "AMD",
+   "market": "US",
+   "layer": "연산·GPU/CPU",
+   "score": 52.9,
+   "setup": "셋업 없음",
+   "trend_points": 5,
+   "rs_rank": 93.0,
+   "close": 418.9599914550781,
+   "last_date": "2026-12-08"
   },
   {
    "ticker": "MU",
    "name": "마이크론",
    "market": "US",
    "layer": "메모리·HBM",
-   "score": 47.9,
+   "score": 47.0,
    "setup": "셋업 없음",
    "trend_points": 4,
-   "rs_rank": 93.0,
-   "close": 678.1199951171875,
-   "last_date": "2026-12-07"
+   "rs_rank": 90.0,
+   "close": 665.1500244140625,
+   "last_date": "2026-12-08"
   },
   {
    "ticker": "010120.KS",
    "name": "LS ELECTRIC",
    "market": "KR",
    "layer": "전력·배전",
-   "score": 46.9,
+   "score": 46.0,
    "setup": "셋업 없음",
    "trend_points": 5,
-   "rs_rank": 73.0,
-   "close": 153400.0,
-   "last_date": "2026-12-08"
+   "rs_rank": 70.0,
+   "close": 153300.0,
+   "last_date": "2026-12-09"
   },
   {
    "ticker": "000660.KS",
    "name": "SK하이닉스",
    "market": "KR",
    "layer": "메모리·HBM",
-   "score": 46.1,
+   "score": 44.0,
    "setup": "셋업 없음",
    "trend_points": 4,
-   "rs_rank": 87.0,
-   "close": 1270000.0,
+   "rs_rank": 80.0,
+   "close": 1230000.0,
+   "last_date": "2026-12-09"
+  },
+  {
+   "ticker": "MRVL",
+   "name": "마벨",
+   "market": "US",
+   "layer": "네트워크·광DSP/맞춤형칩",
+   "score": 35.1,
+   "setup": "셋업 없음",
+   "trend_points": 3,
+   "rs_rank": 67.0,
+   "close": 146.7899932861328,
    "last_date": "2026-12-08"
   },
   {
@@ -240,71 +251,47 @@
    "name": "삼성전자",
    "market": "KR",
    "layer": "메모리·파운드리",
-   "score": 35.1,
-   "setup": "셋업 없음",
-   "trend_points": 3,
-   "rs_rank": 67.0,
-   "close": 187000.0,
-   "last_date": "2026-12-08"
-  },
-  {
-   "ticker": "MRVL",
-   "name": "마벨",
-   "market": "US",
-   "layer": "네트워크·광DSP/맞춤형칩",
    "score": 33.9,
    "setup": "셋업 없음",
    "trend_points": 3,
    "rs_rank": 63.0,
-   "close": 146.7100067138672,
-   "last_date": "2026-12-07"
+   "close": 181300.0,
+   "last_date": "2026-12-09"
   },
   {
    "ticker": "ALAB",
    "name": "아스테라 랩스",
    "market": "US",
    "layer": "네트워크·칩간연결",
-   "score": 33.0,
-   "setup": "셋업 없음",
-   "trend_points": 3,
-   "rs_rank": 60.0,
-   "close": 186.61000061035156,
-   "last_date": "2026-12-07"
-  },
-  {
-   "ticker": "COHR",
-   "name": "코히런트",
-   "market": "US",
-   "layer": "네트워크·광트랜시버",
    "score": 30.0,
    "setup": "셋업 없음",
    "trend_points": 3,
    "rs_rank": 50.0,
-   "close": 238.9499969482422,
-   "last_date": "2026-12-07"
+   "close": 181.1999969482422,
+   "last_date": "2026-12-08"
   },
   {
    "ticker": "TSM",
    "name": "TSMC",
    "market": "US",
    "layer": "파운드리·첨단패키징",
-   "score": 27.1,
+   "score": 28.0,
    "setup": "셋업 없음",
    "trend_points": 2,
-   "rs_rank": 57.0,
-   "close": 340.79998779296875,
-   "last_date": "2026-12-07"
+   "rs_rank": 60.0,
+   "close": 337.6400146484375,
+   "last_date": "2026-12-08"
   },
   {
-   "ticker": "298040.KS",
-   "name": "효성중공업",
-   "market": "KR",
-   "layer": "전력·변압기/차단기",
-   "score": 27.0,
+   "ticker": "COHR",
+   "name": "코히런트",
+   "market": "US",
+   "layer": "네트워크·광트랜시버",
+   "score": 27.9,
    "setup": "셋업 없음",
    "trend_points": 3,
-   "rs_rank": 40.0,
-   "close": 2194000.0,
+   "rs_rank": 43.0,
+   "close": 230.5,
    "last_date": "2026-12-08"
   },
   {
@@ -312,36 +299,48 @@
    "name": "ASML",
    "market": "US",
    "layer": "장비·EUV",
-   "score": 25.9,
+   "score": 27.1,
    "setup": "셋업 없음",
    "trend_points": 2,
-   "rs_rank": 53.0,
-   "close": 1333.5699462890625,
-   "last_date": "2026-12-07"
+   "rs_rank": 57.0,
+   "close": 1329.5699462890625,
+   "last_date": "2026-12-08"
   },
   {
    "ticker": "LITE",
    "name": "루멘텀",
    "market": "US",
    "layer": "네트워크·광레이저",
-   "score": 24.9,
+   "score": 26.1,
    "setup": "셋업 없음",
    "trend_points": 3,
-   "rs_rank": 33.0,
-   "close": 552.2899780273438,
-   "last_date": "2026-12-07"
+   "rs_rank": 37.0,
+   "close": 557.219970703125,
+   "last_date": "2026-12-08"
   },
   {
    "ticker": "GEV",
    "name": "GE 버노바",
    "market": "US",
    "layer": "전력·가스터빈/전력망",
-   "score": 22.9,
+   "score": 25.9,
    "setup": "셋업 없음",
    "trend_points": 2,
-   "rs_rank": 43.0,
-   "close": 731.4199829101562,
-   "last_date": "2026-12-07"
+   "rs_rank": 53.0,
+   "close": 739.5499877929688,
+   "last_date": "2026-12-08"
+  },
+  {
+   "ticker": "AVGO",
+   "name": "브로드컴",
+   "market": "US",
+   "layer": "연산·맞춤형칩/네트워크",
+   "score": 19.9,
+   "setup": "셋업 없음",
+   "trend_points": 2,
+   "rs_rank": 33.0,
+   "close": 312.0400085449219,
+   "last_date": "2026-12-08"
   },
   {
    "ticker": "GOOGL",
@@ -352,43 +351,43 @@
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 47.0,
-   "close": 287.75,
-   "last_date": "2026-12-07"
-  },
-  {
-   "ticker": "AVGO",
-   "name": "브로드컴",
-   "market": "US",
-   "layer": "연산·맞춤형칩/네트워크",
-   "score": 19.0,
-   "setup": "셋업 없음",
-   "trend_points": 2,
-   "rs_rank": 30.0,
-   "close": 310.2200012207031,
-   "last_date": "2026-12-07"
+   "close": 284.54998779296875,
+   "last_date": "2026-12-08"
   },
   {
    "ticker": "ETN",
    "name": "이튼",
    "market": "US",
    "layer": "전력·배전/UPS",
-   "score": 16.1,
+   "score": 17.0,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 37.0,
-   "close": 328.2099914550781,
-   "last_date": "2026-12-07"
+   "rs_rank": 40.0,
+   "close": 329.0199890136719,
+   "last_date": "2026-12-08"
   },
   {
-   "ticker": "267260.KS",
-   "name": "HD현대일렉트릭",
+   "ticker": "298040.KS",
+   "name": "효성중공업",
    "market": "KR",
-   "layer": "전력·초고압변압기",
-   "score": 16.0,
+   "layer": "전력·변압기/차단기",
+   "score": 16.9,
    "setup": "셋업 없음",
    "trend_points": 2,
-   "rs_rank": 20.0,
-   "close": 544000.0,
+   "rs_rank": 23.0,
+   "close": 2123000.0,
+   "last_date": "2026-12-09"
+  },
+  {
+   "ticker": "NOW",
+   "name": "서비스나우",
+   "market": "US",
+   "layer": "소프트웨어·워크플로",
+   "score": 15.1,
+   "setup": "셋업 없음",
+   "trend_points": 2,
+   "rs_rank": 17.0,
+   "close": 86.16999816894531,
    "last_date": "2026-12-08"
   },
   {
@@ -400,20 +399,32 @@
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 27.0,
-   "close": 171000.0,
-   "last_date": "2026-12-08"
+   "close": 171100.0,
+   "last_date": "2026-12-09"
   },
   {
-   "ticker": "NOW",
-   "name": "서비스나우",
-   "market": "US",
-   "layer": "소프트웨어·워크플로",
+   "ticker": "267260.KS",
+   "name": "HD현대일렉트릭",
+   "market": "KR",
+   "layer": "전력·초고압변압기",
    "score": 13.0,
    "setup": "셋업 없음",
    "trend_points": 2,
    "rs_rank": 10.0,
-   "close": 83.48999786376953,
-   "last_date": "2026-12-07"
+   "close": 507000.0,
+   "last_date": "2026-12-09"
+  },
+  {
+   "ticker": "CEG",
+   "name": "컨스텔레이션 에너지",
+   "market": "US",
+   "layer": "전력·원전",
+   "score": 9.0,
+   "setup": "셋업 없음",
+   "trend_points": 0,
+   "rs_rank": 30.0,
+   "close": 240.1199951171875,
+   "last_date": "2026-12-08"
   },
   {
    "ticker": "NVDA",
@@ -424,20 +435,20 @@
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 13.0,
-   "close": 130.8699951171875,
-   "last_date": "2026-12-07"
+   "close": 129.86000061035156,
+   "last_date": "2026-12-08"
   },
   {
-   "ticker": "CEG",
-   "name": "컨스텔레이션 에너지",
+   "ticker": "VRT",
+   "name": "버티브",
    "market": "US",
-   "layer": "전력·원전",
-   "score": 6.9,
+   "layer": "전력·냉각",
+   "score": 6.0,
    "setup": "셋업 없음",
    "trend_points": 0,
-   "rs_rank": 23.0,
-   "close": 243.22999572753906,
-   "last_date": "2026-12-07"
+   "rs_rank": 20.0,
+   "close": 178.85000610351562,
+   "last_date": "2026-12-08"
   },
   {
    "ticker": "CRDO",
@@ -448,20 +459,8 @@
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 3.0,
-   "close": 94.98999786376953,
-   "last_date": "2026-12-07"
-  },
-  {
-   "ticker": "VRT",
-   "name": "버티브",
-   "market": "US",
-   "layer": "전력·냉각",
-   "score": 5.1,
-   "setup": "셋업 없음",
-   "trend_points": 0,
-   "rs_rank": 17.0,
-   "close": 174.77000427246094,
-   "last_date": "2026-12-07"
+   "close": 90.8499984741211,
+   "last_date": "2026-12-08"
   },
   {
    "ticker": "034020.KS",
@@ -472,8 +471,8 @@
    "setup": "셋업 없음",
    "trend_points": 0,
    "rs_rank": 7.0,
-   "close": 49700.0,
-   "last_date": "2026-12-08"
+   "close": 49750.0,
+   "last_date": "2026-12-09"
   }
  ],
  "skipped": []
