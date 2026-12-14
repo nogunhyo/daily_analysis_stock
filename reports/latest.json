@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:33:21.428237+09:00",
+ "generated_at": "2026-12-14T18:43:26.513410+09:00",
  "regimes": {
   "US": {
    "label": "약세",
@@ -9,9 +9,9 @@
   },
   "KR": {
    "label": "약세",
-   "vs_sma50_pct": -9.42,
-   "vs_sma200_pct": -22.51,
-   "last_date": "2026-12-11"
+   "vs_sma50_pct": -7.87,
+   "vs_sma200_pct": -21.73,
+   "last_date": "2026-12-14"
   }
  },
  "picks": [
@@ -158,8 +158,8 @@
    "setup": "셋업 없음",
    "trend_points": 4,
    "rs_rank": 80.0,
-   "close": 1165000.0,
-   "last_date": "2026-12-11"
+   "close": 1191000.0,
+   "last_date": "2026-12-14"
   },
   {
    "ticker": "MRVL",
@@ -202,12 +202,12 @@
    "name": "효성중공업",
    "market": "KR",
    "layer": "전력·변압기/차단기",
-   "score": 35.9,
+   "score": 34.1,
    "setup": "눌림목",
    "trend_points": 2,
-   "rs_rank": 33.0,
-   "close": 2080000.0,
-   "last_date": "2026-12-11"
+   "rs_rank": 27.0,
+   "close": 2054000.0,
+   "last_date": "2026-12-14"
   },
   {
    "ticker": "AVGO",
@@ -222,28 +222,28 @@
    "last_date": "2026-12-11"
   },
   {
-   "ticker": "005930.KS",
-   "name": "삼성전자",
-   "market": "KR",
-   "layer": "메모리·파운드리",
-   "score": 33.0,
-   "setup": "셋업 없음",
-   "trend_points": 3,
-   "rs_rank": 60.0,
-   "close": 175900.0,
-   "last_date": "2026-12-11"
-  },
-  {
    "ticker": "ALAB",
    "name": "아스테라 랩스",
    "market": "US",
    "layer": "네트워크·칩간연결",
+   "score": 33.0,
+   "setup": "셋업 없음",
+   "trend_points": 3,
+   "rs_rank": 60.0,
+   "close": 187.07000732421875,
+   "last_date": "2026-12-11"
+  },
+  {
+   "ticker": "005930.KS",
+   "name": "삼성전자",
+   "market": "KR",
+   "layer": "메모리·파운드리",
    "score": 32.1,
    "setup": "셋업 없음",
    "trend_points": 3,
    "rs_rank": 57.0,
-   "close": 187.07000732421875,
-   "last_date": "2026-12-11"
+   "close": 175500.0,
+   "last_date": "2026-12-14"
   },
   {
    "ticker": "010120.KS",
@@ -254,8 +254,8 @@
    "setup": "셋업 없음",
    "trend_points": 3,
    "rs_rank": 53.0,
-   "close": 142900.0,
-   "last_date": "2026-12-11"
+   "close": 143900.0,
+   "last_date": "2026-12-14"
   },
   {
    "ticker": "ASML",
@@ -322,10 +322,10 @@
    "name": "알파벳",
    "market": "US",
    "layer": "플랫폼·클라우드/자체칩",
-   "score": 14.0,
+   "score": 14.9,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 30.0,
+   "rs_rank": 33.0,
    "close": 268.8500061035156,
    "last_date": "2026-12-11"
   },
@@ -339,7 +339,7 @@
    "trend_points": 2,
    "rs_rank": 13.0,
    "close": 511000.0,
-   "last_date": "2026-12-11"
+   "last_date": "2026-12-14"
   },
   {
    "ticker": "042700.KS",
@@ -350,8 +350,8 @@
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 23.0,
-   "close": 158900.0,
-   "last_date": "2026-12-11"
+   "close": 164900.0,
+   "last_date": "2026-12-14"
   },
   {
    "ticker": "NVDA",
@@ -370,10 +370,10 @@
    "name": "컨스텔레이션 에너지",
    "market": "US",
    "layer": "전력·원전",
-   "score": 8.1,
+   "score": 9.0,
    "setup": "셋업 없음",
    "trend_points": 0,
-   "rs_rank": 27.0,
+   "rs_rank": 30.0,
    "close": 225.92999267578125,
    "last_date": "2026-12-11"
   },
@@ -422,8 +422,8 @@
    "setup": "셋업 없음",
    "trend_points": 0,
    "rs_rank": 3.0,
-   "close": 47750.0,
-   "last_date": "2026-12-11"
+   "close": 48600.0,
+   "last_date": "2026-12-14"
   }
  ],
  "skipped": []
