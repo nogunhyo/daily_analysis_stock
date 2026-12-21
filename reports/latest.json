@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:55:35.968054+09:00",
+ "generated_at": "2026-12-21T09:46:59.951977+09:00",
  "regimes": {
   "US": {
    "label": "약세",
@@ -9,9 +9,9 @@
   },
   "KR": {
    "label": "약세",
-   "vs_sma50_pct": -4.73,
-   "vs_sma200_pct": -21.15,
-   "last_date": "2026-12-18"
+   "vs_sma50_pct": -3.33,
+   "vs_sma200_pct": -20.33,
+   "last_date": "2026-12-21"
   }
  },
  "picks": [
@@ -29,7 +29,7 @@
    "thesis": "최대 클라우드 AWS, 자체칩(Trainium)으로 추론 원가 절감",
    "entry_rule": "피벗(최근 20일 고가) 돌파 시 매수 (증권사 '감시주문/스톱 매수' 활용)",
    "pivot": 274.0,
-   "atr": 8.4057,
+   "atr": 8.4061,
    "excess_63d_pct": 10.87,
    "trend_failed": [],
    "plan": {
@@ -303,20 +303,20 @@
    "setup": "셋업 없음",
    "trend_points": 3,
    "rs_rank": 63.0,
-   "close": 1225000.0,
-   "last_date": "2026-12-18"
+   "close": 1223000.0,
+   "last_date": "2026-12-21"
   },
   {
    "ticker": "010120.KS",
    "name": "LS ELECTRIC",
    "market": "KR",
    "layer": "전력·배전",
-   "score": 32.0,
+   "score": 29.1,
    "setup": "셋업 없음",
-   "trend_points": 4,
-   "rs_rank": 40.0,
-   "close": 154900.0,
-   "last_date": "2026-12-18"
+   "trend_points": 3,
+   "rs_rank": 47.0,
+   "close": 154400.0,
+   "last_date": "2026-12-21"
   },
   {
    "ticker": "005930.KS",
@@ -327,18 +327,18 @@
    "setup": "셋업 없음",
    "trend_points": 3,
    "rs_rank": 37.0,
-   "close": 178100.0,
-   "last_date": "2026-12-18"
+   "close": 179200.0,
+   "last_date": "2026-12-21"
   },
   {
    "ticker": "GEV",
    "name": "GE 버노바",
    "market": "US",
    "layer": "전력·가스터빈/전력망",
-   "score": 24.1,
+   "score": 22.9,
    "setup": "셋업 없음",
    "trend_points": 2,
-   "rs_rank": 47.0,
+   "rs_rank": 43.0,
    "close": 817.6599731445312,
    "last_date": "2026-12-18"
   },
@@ -347,10 +347,10 @@
    "name": "TSMC",
    "market": "US",
    "layer": "파운드리·첨단패키징",
-   "score": 17.9,
+   "score": 17.0,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 43.0,
+   "rs_rank": 40.0,
    "close": 355.05999755859375,
    "last_date": "2026-12-18"
   },
@@ -363,8 +363,8 @@
    "setup": "셋업 없음",
    "trend_points": 2,
    "rs_rank": 23.0,
-   "close": 2189000.0,
-   "last_date": "2026-12-18"
+   "close": 2214000.0,
+   "last_date": "2026-12-21"
   },
   {
    "ticker": "ETN",
@@ -399,8 +399,8 @@
    "setup": "셋업 없음",
    "trend_points": 2,
    "rs_rank": 13.0,
-   "close": 549000.0,
-   "last_date": "2026-12-18"
+   "close": 560000.0,
+   "last_date": "2026-12-21"
   },
   {
    "ticker": "042700.KS",
@@ -411,8 +411,20 @@
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 27.0,
-   "close": 177800.0,
-   "last_date": "2026-12-18"
+   "close": 178000.0,
+   "last_date": "2026-12-21"
+  },
+  {
+   "ticker": "034020.KS",
+   "name": "두산에너빌리티",
+   "market": "KR",
+   "layer": "전력·가스터빈/원전",
+   "score": 10.9,
+   "setup": "셋업 없음",
+   "trend_points": 2,
+   "rs_rank": 3.0,
+   "close": 51800.0,
+   "last_date": "2026-12-21"
   },
   {
    "ticker": "NVDA",
@@ -460,18 +472,6 @@
    "trend_points": 0,
    "rs_rank": 20.0,
    "close": 191.80999755859375,
-   "last_date": "2026-12-18"
-  },
-  {
-   "ticker": "034020.KS",
-   "name": "두산에너빌리티",
-   "market": "KR",
-   "layer": "전력·가스터빈/원전",
-   "score": 5.9,
-   "setup": "셋업 없음",
-   "trend_points": 1,
-   "rs_rank": 3.0,
-   "close": 50400.0,
    "last_date": "2026-12-18"
   }
  ],
