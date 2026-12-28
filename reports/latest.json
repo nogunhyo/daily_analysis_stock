@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:51:50.471528+09:00",
+ "generated_at": "2026-12-28T10:44:38.050668+09:00",
  "regimes": {
   "US": {
    "label": "약세",
@@ -9,9 +9,9 @@
   },
   "KR": {
    "label": "약세",
-   "vs_sma50_pct": -1.8,
-   "vs_sma200_pct": -19.7,
-   "last_date": "2026-12-24"
+   "vs_sma50_pct": -3.06,
+   "vs_sma200_pct": -20.88,
+   "last_date": "2026-12-28"
   }
  },
  "picks": [
@@ -231,18 +231,42 @@
    "setup": "셋업 없음",
    "trend_points": 3,
    "rs_rank": 67.0,
-   "close": 1178000.0,
-   "last_date": "2026-12-24"
+   "close": 1150000.0,
+   "last_date": "2026-12-28"
+  },
+  {
+   "ticker": "298040.KS",
+   "name": "효성중공업",
+   "market": "KR",
+   "layer": "전력·변압기/차단기",
+   "score": 34.1,
+   "setup": "눌림목",
+   "trend_points": 2,
+   "rs_rank": 27.0,
+   "close": 2166000.0,
+   "last_date": "2026-12-28"
+  },
+  {
+   "ticker": "010120.KS",
+   "name": "LS ELECTRIC",
+   "market": "KR",
+   "layer": "전력·배전",
+   "score": 32.1,
+   "setup": "셋업 없음",
+   "trend_points": 3,
+   "rs_rank": 57.0,
+   "close": 154900.0,
+   "last_date": "2026-12-28"
   },
   {
    "ticker": "ALAB",
    "name": "아스테라 랩스",
    "market": "US",
    "layer": "네트워크·칩간연결",
-   "score": 32.1,
+   "score": 30.9,
    "setup": "셋업 없음",
    "trend_points": 3,
-   "rs_rank": 57.0,
+   "rs_rank": 53.0,
    "close": 207.0500030517578,
    "last_date": "2026-12-24"
   },
@@ -251,34 +275,22 @@
    "name": "삼성전자",
    "market": "KR",
    "layer": "메모리·파운드리",
-   "score": 29.1,
+   "score": 27.0,
    "setup": "셋업 없음",
    "trend_points": 3,
-   "rs_rank": 47.0,
-   "close": 183700.0,
-   "last_date": "2026-12-24"
-  },
-  {
-   "ticker": "010120.KS",
-   "name": "LS ELECTRIC",
-   "market": "KR",
-   "layer": "전력·배전",
-   "score": 26.1,
-   "setup": "셋업 없음",
-   "trend_points": 3,
-   "rs_rank": 37.0,
-   "close": 156100.0,
-   "last_date": "2026-12-24"
+   "rs_rank": 40.0,
+   "close": 180700.0,
+   "last_date": "2026-12-28"
   },
   {
    "ticker": "GEV",
    "name": "GE 버노바",
    "market": "US",
    "layer": "전력·가스터빈/전력망",
-   "score": 25.0,
+   "score": 24.1,
    "setup": "셋업 없음",
    "trend_points": 2,
-   "rs_rank": 50.0,
+   "rs_rank": 47.0,
    "close": 813.739990234375,
    "last_date": "2026-12-24"
   },
@@ -287,23 +299,11 @@
    "name": "루멘텀",
    "market": "US",
    "layer": "네트워크·광레이저",
-   "score": 20.9,
+   "score": 20.0,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 53.0,
+   "rs_rank": 50.0,
    "close": 632.3300170898438,
-   "last_date": "2026-12-24"
-  },
-  {
-   "ticker": "298040.KS",
-   "name": "효성중공업",
-   "market": "KR",
-   "layer": "전력·변압기/차단기",
-   "score": 18.1,
-   "setup": "셋업 없음",
-   "trend_points": 2,
-   "rs_rank": 27.0,
-   "close": 2196000.0,
    "last_date": "2026-12-24"
   },
   {
@@ -323,10 +323,10 @@
    "name": "ASML",
    "market": "US",
    "layer": "장비·EUV",
-   "score": 17.0,
+   "score": 16.1,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 40.0,
+   "rs_rank": 37.0,
    "close": 1344.5400390625,
    "last_date": "2026-12-24"
   },
@@ -351,8 +351,8 @@
    "setup": "셋업 없음",
    "trend_points": 2,
    "rs_rank": 13.0,
-   "close": 552000.0,
-   "last_date": "2026-12-24"
+   "close": 545000.0,
+   "last_date": "2026-12-28"
   },
   {
    "ticker": "034020.KS",
@@ -363,8 +363,8 @@
    "setup": "셋업 없음",
    "trend_points": 2,
    "rs_rank": 7.0,
-   "close": 54900.0,
-   "last_date": "2026-12-24"
+   "close": 54000.0,
+   "last_date": "2026-12-28"
   },
   {
    "ticker": "042700.KS",
@@ -375,8 +375,8 @@
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 20.0,
-   "close": 165100.0,
-   "last_date": "2026-12-24"
+   "close": 160400.0,
+   "last_date": "2026-12-28"
   },
   {
    "ticker": "NVDA",
