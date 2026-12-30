@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:02:52.262779+09:00",
+ "generated_at": "2026-12-30T11:17:59.138313+09:00",
  "regimes": {
   "US": {
    "label": "약세",
@@ -9,9 +9,9 @@
   },
   "KR": {
    "label": "약세",
-   "vs_sma50_pct": -1.97,
-   "vs_sma200_pct": -20.19,
-   "last_date": "2026-12-29"
+   "vs_sma50_pct": -3.67,
+   "vs_sma200_pct": -21.69,
+   "last_date": "2026-12-30"
   }
  },
  "picks": [
@@ -59,7 +59,7 @@
     "earnings_growth_yoy_pct": -3.1,
     "operating_margin_pct": 13.1,
     "forward_pe": 25.1,
-    "trailing_pe": 22.2,
+    "trailing_pe": 22.1,
     "source": "Yahoo Finance (누락·오류 가능, 참고용)"
    }
   },
@@ -106,8 +106,8 @@
     "revenue_growth_yoy_pct": 58.5,
     "earnings_growth_yoy_pct": 82.1,
     "operating_margin_pct": 43.8,
-    "forward_pe": 38.7,
-    "trailing_pe": 61.1,
+    "forward_pe": 38.4,
+    "trailing_pe": 62.4,
     "source": "Yahoo Finance (누락·오류 가능, 참고용)"
    }
   },
@@ -155,7 +155,7 @@
     "revenue_growth_yoy_pct": 39.2,
     "earnings_growth_yoy_pct": null,
     "operating_margin_pct": -7.9,
-    "forward_pe": 202.9,
+    "forward_pe": 212.7,
     "trailing_pe": null,
     "source": "Yahoo Finance (누락·오류 가능, 참고용)"
    }
@@ -319,6 +319,18 @@
    "last_date": "2026-12-28"
   },
   {
+   "ticker": "GOOGL",
+   "name": "알파벳",
+   "market": "US",
+   "layer": "플랫폼·클라우드/자체칩",
+   "score": 36.1,
+   "setup": "돌파 대기",
+   "trend_points": 0,
+   "rs_rank": 37.0,
+   "close": 290.1600036621094,
+   "last_date": "2026-12-28"
+  },
+  {
    "ticker": "000660.KS",
    "name": "SK하이닉스",
    "market": "KR",
@@ -327,20 +339,20 @@
    "setup": "셋업 없음",
    "trend_points": 3,
    "rs_rank": 67.0,
-   "close": 1171000.0,
-   "last_date": "2026-12-29"
+   "close": 1117000.0,
+   "last_date": "2026-12-30"
   },
   {
-   "ticker": "GOOGL",
-   "name": "알파벳",
-   "market": "US",
-   "layer": "플랫폼·클라우드/자체칩",
-   "score": 34.9,
+   "ticker": "034020.KS",
+   "name": "두산에너빌리티",
+   "market": "KR",
+   "layer": "전력·가스터빈/원전",
+   "score": 35.0,
    "setup": "돌파 대기",
-   "trend_points": 0,
-   "rs_rank": 33.0,
-   "close": 290.1600036621094,
-   "last_date": "2026-12-28"
+   "trend_points": 2,
+   "rs_rank": 10.0,
+   "close": 55500.0,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "010120.KS",
@@ -351,20 +363,8 @@
    "setup": "셋업 없음",
    "trend_points": 3,
    "rs_rank": 63.0,
-   "close": 160100.0,
-   "last_date": "2026-12-29"
-  },
-  {
-   "ticker": "034020.KS",
-   "name": "두산에너빌리티",
-   "market": "KR",
-   "layer": "전력·가스터빈/원전",
-   "score": 30.1,
-   "setup": "돌파 대기",
-   "trend_points": 2,
-   "rs_rank": 7.0,
-   "close": 55400.0,
-   "last_date": "2026-12-29"
+   "close": 157300.0,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "ALAB",
@@ -383,22 +383,22 @@
    "name": "삼성전자",
    "market": "KR",
    "layer": "메모리·파운드리",
-   "score": 29.1,
+   "score": 24.9,
    "setup": "셋업 없음",
    "trend_points": 3,
-   "rs_rank": 47.0,
-   "close": 180900.0,
-   "last_date": "2026-12-29"
+   "rs_rank": 33.0,
+   "close": 176200.0,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "GEV",
    "name": "GE 버노바",
    "market": "US",
    "layer": "전력·가스터빈/전력망",
-   "score": 22.9,
+   "score": 24.1,
    "setup": "셋업 없음",
    "trend_points": 2,
-   "rs_rank": 43.0,
+   "rs_rank": 47.0,
    "close": 816.0900268554688,
    "last_date": "2026-12-28"
   },
@@ -411,18 +411,18 @@
    "setup": "셋업 없음",
    "trend_points": 2,
    "rs_rank": 27.0,
-   "close": 2279000.0,
-   "last_date": "2026-12-29"
+   "close": 2224000.0,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "LITE",
    "name": "루멘텀",
    "market": "US",
    "layer": "네트워크·광레이저",
-   "score": 17.0,
+   "score": 17.9,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 40.0,
+   "rs_rank": 43.0,
    "close": 633.5399780273438,
    "last_date": "2026-12-28"
   },
@@ -431,10 +431,10 @@
    "name": "TSMC",
    "market": "US",
    "layer": "파운드리·첨단패키징",
-   "score": 16.1,
+   "score": 17.0,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 37.0,
+   "rs_rank": 40.0,
    "close": 348.0299987792969,
    "last_date": "2026-12-28"
   },
@@ -447,8 +447,8 @@
    "setup": "셋업 없음",
    "trend_points": 2,
    "rs_rank": 17.0,
-   "close": 572000.0,
-   "last_date": "2026-12-29"
+   "close": 574000.0,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "ETN",
@@ -471,8 +471,8 @@
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 20.0,
-   "close": 162600.0,
-   "last_date": "2026-12-29"
+   "close": 161700.0,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "NVDA",
@@ -491,10 +491,10 @@
    "name": "서비스나우",
    "market": "US",
    "layer": "소프트웨어·워크플로",
-   "score": 8.0,
+   "score": 7.1,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 10.0,
+   "rs_rank": 7.0,
    "close": 79.62000274658203,
    "last_date": "2026-12-28"
   },
