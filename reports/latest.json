@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T10:59:50.665898+09:00",
+ "generated_at": "2027-01-01T11:14:23.557724+09:00",
  "regimes": {
   "US": {
    "label": "약세",
-   "vs_sma50_pct": 0.69,
-   "vs_sma200_pct": -1.85,
-   "last_date": "2026-12-29"
+   "vs_sma50_pct": 0.07,
+   "vs_sma200_pct": -2.65,
+   "last_date": "2026-12-30"
   },
   "KR": {
    "label": "약세",
@@ -24,29 +24,29 @@
    "setup": "돌파 대기",
    "trend_points": 8,
    "rs_rank": 80.0,
-   "close": 273.989990234375,
-   "last_date": "2026-12-29",
+   "close": 271.8399963378906,
+   "last_date": "2026-12-30",
    "thesis": "최대 클라우드 AWS, 자체칩(Trainium)으로 추론 원가 절감",
    "entry_rule": "피벗(최근 20일 고가) 돌파 시 매수 (증권사 '감시주문/스톱 매수' 활용)",
    "pivot": 275.6000061035156,
-   "atr": 6.5705,
-   "excess_63d_pct": 19.48,
+   "atr": 6.4933,
+   "excess_63d_pct": 18.43,
    "trend_failed": [],
    "plan": {
-    "entry": 276.26,
-    "stop": 263.11,
-    "r": 13.15,
-    "risk_pct": 4.76,
-    "add1": 289.41,
-    "add1_stop": 276.26,
-    "add2": 302.56,
-    "add2_stop": 289.41,
-    "target": 315.71,
+    "entry": 276.25,
+    "stop": 263.26,
+    "r": 12.99,
+    "risk_pct": 4.7,
+    "add1": 289.24,
+    "add1_stop": 276.25,
+    "add2": 302.23,
+    "add2_stop": 289.24,
+    "target": 315.22,
     "target_r": 3,
     "tranche_pcts": [
-     10.5,
-     6.3,
-     4.2
+     10.63,
+     6.38,
+     4.25
     ],
     "risk_budget_pct": 0.5
    },
@@ -58,8 +58,56 @@
     "revenue_growth_yoy_pct": 12.1,
     "earnings_growth_yoy_pct": -3.1,
     "operating_margin_pct": 13.1,
-    "forward_pe": 24.9,
-    "trailing_pe": 22.0,
+    "forward_pe": 24.7,
+    "trailing_pe": 21.8,
+    "source": "Yahoo Finance (누락·오류 가능, 참고용)"
+   }
+  },
+  {
+   "ticker": "CRWD",
+   "name": "크라우드스트라이크",
+   "market": "US",
+   "layer": "소프트웨어·보안",
+   "score": 92.0,
+   "setup": "돌파 대기",
+   "trend_points": 8,
+   "rs_rank": 100.0,
+   "close": 272.1000061035156,
+   "last_date": "2026-12-30",
+   "thesis": "에이전트가 늘수록 '누가 무엇에 접근하나'를 지키는 보안 수요 증가. 엔드포인트 보안 선두",
+   "entry_rule": "피벗(최근 20일 고가) 돌파 시 매수 (증권사 '감시주문/스톱 매수' 활용)",
+   "pivot": 280.6600036621094,
+   "atr": 13.0478,
+   "excess_63d_pct": 12.1,
+   "trend_failed": [],
+   "plan": {
+    "entry": 281.96,
+    "stop": 255.86,
+    "r": 26.1,
+    "risk_pct": 9.26,
+    "add1": 308.06,
+    "add1_stop": 281.96,
+    "add2": 334.16,
+    "add2_stop": 308.06,
+    "target": 360.26,
+    "target_r": 3,
+    "tranche_pcts": [
+     5.4,
+     3.24,
+     2.16
+    ],
+    "risk_budget_pct": 0.5
+   },
+   "warnings": [
+    "시장 약세 구간 → 1회 위험 절반으로 축소"
+   ],
+   "earnings_date": "2027-03-02",
+   "fundamentals": {
+    "revenue_growth_yoy_pct": 28.3,
+    "earnings_growth_yoy_pct": null,
+    "operating_margin_pct": -1.3,
+    "forward_pe": 162.4,
+    "trailing_pe": 2246.4,
     "source": "Yahoo Finance (누락·오류 가능, 참고용)"
    }
   },
@@ -72,29 +120,29 @@
    "setup": "돌파 대기",
    "trend_points": 8,
    "rs_rank": 93.0,
-   "close": 232.72000122070312,
-   "last_date": "2026-12-29",
+   "close": 233.24000549316406,
+   "last_date": "2026-12-30",
    "thesis": "GPU 클러스터를 묶는 AI 데이터센터 이더넷 스위치 선두. 안정적인 네트워크 OS(EOS)가 해자",
    "entry_rule": "피벗(최근 20일 고가) 돌파 시 매수 (증권사 '감시주문/스톱 매수' 활용)",
-   "pivot": 237.45599365234375,
-   "atr": 9.8495,
-   "excess_63d_pct": 23.13,
+   "pivot": 238.27999877929688,
+   "atr": 9.5931,
+   "excess_63d_pct": 23.89,
    "trend_failed": [],
    "plan": {
-    "entry": 238.44,
-    "stop": 218.74,
-    "r": 19.7,
-    "risk_pct": 8.26,
-    "add1": 258.14,
-    "add1_stop": 238.44,
-    "add2": 277.84,
-    "add2_stop": 258.14,
-    "target": 297.54,
+    "entry": 239.24,
+    "stop": 220.05,
+    "r": 19.19,
+    "risk_pct": 8.02,
+    "add1": 258.43,
+    "add1_stop": 239.24,
+    "add2": 277.62,
+    "add2_stop": 258.43,
+    "target": 296.81,
     "target_r": 3,
     "tranche_pcts": [
-     6.05,
-     3.63,
-     2.42
+     6.23,
+     3.74,
+     2.49
     ],
     "risk_budget_pct": 0.5
    },
@@ -106,57 +154,8 @@
     "revenue_growth_yoy_pct": 58.5,
     "earnings_growth_yoy_pct": 82.1,
     "operating_margin_pct": 43.8,
-    "forward_pe": 38.5,
-    "trailing_pe": 60.7,
-    "source": "Yahoo Finance (누락·오류 가능, 참고용)"
-   }
-  },
-  {
-   "ticker": "NET",
-   "name": "클라우드플레어",
-   "market": "US",
-   "layer": "소프트웨어·엣지네트워크/보안",
-   "score": 87.1,
-   "setup": "돌파 대기",
-   "trend_points": 8,
-   "rs_rank": 97.0,
-   "close": 397.5400085449219,
-   "last_date": "2026-12-29",
-   "thesis": "전 세계 엣지 네트워크로 AI 크롤러·에이전트 트래픽 관리와 과금 인프라 제공. 리스크: 높은 밸류에이션",
-   "entry_rule": "피벗(최근 20일 고가) 돌파 시 매수 (증권사 '감시주문/스톱 매수' 활용)",
-   "pivot": 403.260009765625,
-   "atr": 20.7325,
-   "excess_63d_pct": 21.26,
-   "trend_failed": [],
-   "plan": {
-    "entry": 405.33,
-    "stop": 363.86,
-    "r": 41.47,
-    "risk_pct": 10.23,
-    "add1": 446.8,
-    "add1_stop": 405.33,
-    "add2": 488.27,
-    "add2_stop": 446.8,
-    "target": 529.74,
-    "target_r": 3,
-    "tranche_pcts": [
-     4.89,
-     2.93,
-     1.95
-    ],
-    "risk_budget_pct": 0.5
-   },
-   "warnings": [
-    "손절폭 10.2%로 큼 → 비중 자동 축소됨",
-    "시장 약세 구간 → 1회 위험 절반으로 축소"
-   ],
-   "earnings_date": "2027-02-09",
-   "fundamentals": {
-    "revenue_growth_yoy_pct": 39.2,
-    "earnings_growth_yoy_pct": null,
-    "operating_margin_pct": -7.9,
-    "forward_pe": 214.8,
-    "trailing_pe": null,
+    "forward_pe": 37.6,
+    "trailing_pe": 61.1,
     "source": "Yahoo Finance (누락·오류 가능, 참고용)"
    }
   }
@@ -171,8 +170,20 @@
    "setup": "돌파 대기",
    "trend_points": 8,
    "rs_rank": 80.0,
-   "close": 273.989990234375,
-   "last_date": "2026-12-29"
+   "close": 271.8399963378906,
+   "last_date": "2026-12-30"
+  },
+  {
+   "ticker": "CRWD",
+   "name": "크라우드스트라이크",
+   "market": "US",
+   "layer": "소프트웨어·보안",
+   "score": 92.0,
+   "setup": "돌파 대기",
+   "trend_points": 8,
+   "rs_rank": 100.0,
+   "close": 272.1000061035156,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "ANET",
@@ -183,32 +194,44 @@
    "setup": "돌파 대기",
    "trend_points": 8,
    "rs_rank": 93.0,
-   "close": 232.72000122070312,
-   "last_date": "2026-12-29"
-  },
-  {
-   "ticker": "NET",
-   "name": "클라우드플레어",
-   "market": "US",
-   "layer": "소프트웨어·엣지네트워크/보안",
-   "score": 87.1,
-   "setup": "돌파 대기",
-   "trend_points": 8,
-   "rs_rank": 97.0,
-   "close": 397.5400085449219,
-   "last_date": "2026-12-29"
+   "close": 233.24000549316406,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "PLTR",
    "name": "팔란티어",
    "market": "US",
    "layer": "소프트웨어·데이터/에이전트",
-   "score": 86.9,
-   "setup": "돌파 대기",
+   "score": 85.1,
+   "setup": "돌파 직후",
    "trend_points": 8,
-   "rs_rank": 83.0,
-   "close": 208.52999877929688,
-   "last_date": "2026-12-29"
+   "rs_rank": 87.0,
+   "close": 212.9199981689453,
+   "last_date": "2026-12-30"
+  },
+  {
+   "ticker": "NET",
+   "name": "클라우드플레어",
+   "market": "US",
+   "layer": "소프트웨어·엣지네트워크/보안",
+   "score": 78.1,
+   "setup": "과열(추격 금지)",
+   "trend_points": 8,
+   "rs_rank": 97.0,
+   "close": 417.010009765625,
+   "last_date": "2026-12-30"
+  },
+  {
+   "ticker": "MSFT",
+   "name": "마이크로소프트",
+   "market": "US",
+   "layer": "플랫폼·클라우드",
+   "score": 76.9,
+   "setup": "돌파 대기",
+   "trend_points": 6,
+   "rs_rank": 73.0,
+   "close": 462.1700134277344,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "AVGO",
@@ -219,20 +242,8 @@
    "setup": "돌파 대기",
    "trend_points": 6,
    "rs_rank": 77.0,
-   "close": 397.9800109863281,
-   "last_date": "2026-12-29"
-  },
-  {
-   "ticker": "CRWD",
-   "name": "크라우드스트라이크",
-   "market": "US",
-   "layer": "소프트웨어·보안",
-   "score": 70.0,
-   "setup": "셋업 없음",
-   "trend_points": 8,
-   "rs_rank": 100.0,
-   "close": 263.1300048828125,
-   "last_date": "2026-12-29"
+   "close": 393.69000244140625,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "COHR",
@@ -243,32 +254,20 @@
    "setup": "눌림목",
    "trend_points": 3,
    "rs_rank": 57.0,
-   "close": 248.1999969482422,
-   "last_date": "2026-12-29"
-  },
-  {
-   "ticker": "MSFT",
-   "name": "마이크로소프트",
-   "market": "US",
-   "layer": "플랫폼·클라우드",
-   "score": 51.0,
-   "setup": "셋업 없음",
-   "trend_points": 6,
-   "rs_rank": 70.0,
-   "close": 461.8399963378906,
-   "last_date": "2026-12-29"
+   "close": 244.52000427246094,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "CEG",
    "name": "컨스텔레이션 에너지",
    "market": "US",
    "layer": "전력·원전",
-   "score": 50.9,
+   "score": 47.1,
    "setup": "돌파 대기",
-   "trend_points": 2,
-   "rs_rank": 63.0,
-   "close": 278.82000732421875,
-   "last_date": "2026-12-29"
+   "trend_points": 1,
+   "rs_rank": 67.0,
+   "close": 270.989990234375,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "AMD",
@@ -279,55 +278,31 @@
    "setup": "셋업 없음",
    "trend_points": 4,
    "rs_rank": 90.0,
-   "close": 476.95001220703125,
-   "last_date": "2026-12-29"
-  },
-  {
-   "ticker": "ASML",
-   "name": "ASML",
-   "market": "US",
-   "layer": "장비·EUV",
-   "score": 47.0,
-   "setup": "돌파 대기",
-   "trend_points": 2,
-   "rs_rank": 50.0,
-   "close": 1375.280029296875,
-   "last_date": "2026-12-29"
+   "close": 473.04998779296875,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "MU",
    "name": "마이크론",
    "market": "US",
    "layer": "메모리·HBM",
-   "score": 46.1,
+   "score": 44.9,
    "setup": "셋업 없음",
    "trend_points": 4,
-   "rs_rank": 87.0,
-   "close": 712.3499755859375,
-   "last_date": "2026-12-29"
+   "rs_rank": 83.0,
+   "close": 698.219970703125,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "MRVL",
    "name": "마벨",
    "market": "US",
    "layer": "네트워크·광DSP/맞춤형칩",
-   "score": 41.9,
+   "score": 41.0,
    "setup": "셋업 없음",
    "trend_points": 4,
-   "rs_rank": 73.0,
-   "close": 159.6199951171875,
-   "last_date": "2026-12-29"
-  },
-  {
-   "ticker": "000660.KS",
-   "name": "SK하이닉스",
-   "market": "KR",
-   "layer": "메모리·HBM",
-   "score": 35.1,
-   "setup": "셋업 없음",
-   "trend_points": 3,
-   "rs_rank": 67.0,
-   "close": 1124000.0,
+   "rs_rank": 70.0,
+   "close": 157.9600067138672,
    "last_date": "2026-12-30"
   },
   {
@@ -340,6 +315,18 @@
    "trend_points": 2,
    "rs_rank": 10.0,
    "close": 55800.0,
+   "last_date": "2026-12-30"
+  },
+  {
+   "ticker": "000660.KS",
+   "name": "SK하이닉스",
+   "market": "KR",
+   "layer": "메모리·HBM",
+   "score": 33.9,
+   "setup": "셋업 없음",
+   "trend_points": 3,
+   "rs_rank": 63.0,
+   "close": 1124000.0,
    "last_date": "2026-12-30"
   },
   {
@@ -359,22 +346,22 @@
    "name": "아스테라 랩스",
    "market": "US",
    "layer": "네트워크·칩간연결",
-   "score": 30.9,
+   "score": 27.9,
    "setup": "셋업 없음",
    "trend_points": 3,
-   "rs_rank": 53.0,
-   "close": 197.75,
-   "last_date": "2026-12-29"
+   "rs_rank": 43.0,
+   "close": 195.02999877929688,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "005930.KS",
    "name": "삼성전자",
    "market": "KR",
    "layer": "메모리·파운드리",
-   "score": 26.1,
+   "score": 27.0,
    "setup": "셋업 없음",
    "trend_points": 3,
-   "rs_rank": 37.0,
+   "rs_rank": 40.0,
    "close": 176100.0,
    "last_date": "2026-12-30"
   },
@@ -387,8 +374,32 @@
    "setup": "셋업 없음",
    "trend_points": 2,
    "rs_rank": 47.0,
-   "close": 809.2899780273438,
-   "last_date": "2026-12-29"
+   "close": 807.0499877929688,
+   "last_date": "2026-12-30"
+  },
+  {
+   "ticker": "LITE",
+   "name": "루멘텀",
+   "market": "US",
+   "layer": "네트워크·광레이저",
+   "score": 20.9,
+   "setup": "셋업 없음",
+   "trend_points": 1,
+   "rs_rank": 53.0,
+   "close": 620.4099731445312,
+   "last_date": "2026-12-30"
+  },
+  {
+   "ticker": "ASML",
+   "name": "ASML",
+   "market": "US",
+   "layer": "장비·EUV",
+   "score": 20.0,
+   "setup": "셋업 없음",
+   "trend_points": 1,
+   "rs_rank": 50.0,
+   "close": 1367.6700439453125,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "298040.KS",
@@ -403,28 +414,16 @@
    "last_date": "2026-12-30"
   },
   {
-   "ticker": "LITE",
-   "name": "루멘텀",
-   "market": "US",
-   "layer": "네트워크·광레이저",
-   "score": 17.9,
-   "setup": "셋업 없음",
-   "trend_points": 1,
-   "rs_rank": 43.0,
-   "close": 626.9299926757812,
-   "last_date": "2026-12-29"
-  },
-  {
    "ticker": "TSM",
    "name": "TSMC",
    "market": "US",
    "layer": "파운드리·첨단패키징",
-   "score": 17.0,
+   "score": 16.1,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 40.0,
-   "close": 342.5899963378906,
-   "last_date": "2026-12-29"
+   "rs_rank": 37.0,
+   "close": 341.3800048828125,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "267260.KS",
@@ -443,12 +442,12 @@
    "name": "이튼",
    "market": "US",
    "layer": "전력·배전/UPS",
-   "score": 14.0,
+   "score": 14.9,
    "setup": "셋업 없음",
    "trend_points": 1,
-   "rs_rank": 30.0,
-   "close": 333.1600036621094,
-   "last_date": "2026-12-29"
+   "rs_rank": 33.0,
+   "close": 331.1400146484375,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "042700.KS",
@@ -467,24 +466,12 @@
    "name": "알파벳",
    "market": "US",
    "layer": "플랫폼·클라우드/자체칩",
-   "score": 9.9,
+   "score": 9.0,
    "setup": "셋업 없음",
    "trend_points": 0,
-   "rs_rank": 33.0,
-   "close": 285.54998779296875,
-   "last_date": "2026-12-29"
-  },
-  {
-   "ticker": "NVDA",
-   "name": "엔비디아",
-   "market": "US",
-   "layer": "연산·GPU",
-   "score": 8.9,
-   "setup": "셋업 없음",
-   "trend_points": 1,
-   "rs_rank": 13.0,
-   "close": 140.11000061035156,
-   "last_date": "2026-12-29"
+   "rs_rank": 30.0,
+   "close": 282.04998779296875,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "NOW",
@@ -495,8 +482,8 @@
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 7.0,
-   "close": 80.25,
-   "last_date": "2026-12-29"
+   "close": 81.0199966430664,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "VRT",
@@ -507,8 +494,8 @@
    "setup": "셋업 없음",
    "trend_points": 0,
    "rs_rank": 23.0,
-   "close": 183.4499969482422,
-   "last_date": "2026-12-29"
+   "close": 180.5800018310547,
+   "last_date": "2026-12-30"
   },
   {
    "ticker": "CRDO",
@@ -519,8 +506,20 @@
    "setup": "셋업 없음",
    "trend_points": 1,
    "rs_rank": 3.0,
-   "close": 89.52999877929688,
-   "last_date": "2026-12-29"
+   "close": 88.2300033569336,
+   "last_date": "2026-12-30"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "엔비디아",
+   "market": "US",
+   "layer": "연산·GPU",
+   "score": 3.9,
+   "setup": "셋업 없음",
+   "trend_points": 0,
+   "rs_rank": 13.0,
+   "close": 136.6699981689453,
+   "last_date": "2026-12-30"
   }
  ],
  "skipped": []
